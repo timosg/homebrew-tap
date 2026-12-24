@@ -5,17 +5,17 @@
 class Hanko < Formula
   desc "Per-folder Git identity, SSH key and gh/glab login"
   homepage "https://github.com/timosg/hanko"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/timosg/hanko/releases/download/v0.3.0/hanko-0.3.0-aarch64-apple-darwin.tar.gz"
-    sha256 "44913522cc87acdff24bea8758d7a7ec9c0c33c570df8808f175ee1bfeabae2e"
+    url "https://github.com/timosg/hanko/releases/download/v0.4.0/hanko-0.4.0-aarch64-apple-darwin.tar.gz"
+    sha256 "e3731f1d8cffc55b0f65aec5462572f78facd5535f9502b4f8172eefe11ecd0b"
   else
-    url "https://github.com/timosg/hanko/releases/download/v0.3.0/hanko-0.3.0-x86_64-apple-darwin.tar.gz"
-    sha256 "5d83521f786a4996a5320d3bd477da67e3b6312fe48d095802a67b33bdabe7b4"
+    url "https://github.com/timosg/hanko/releases/download/v0.4.0/hanko-0.4.0-x86_64-apple-darwin.tar.gz"
+    sha256 "0f5f08f1d8400fb75185a258ebe6518c34062c2d00b4e1b73b7cbea3e919c4cd"
   end
 
   def install
