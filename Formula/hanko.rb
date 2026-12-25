@@ -5,17 +5,17 @@
 class Hanko < Formula
   desc "Per-folder Git identity, SSH key and gh/glab login"
   homepage "https://github.com/timosg/hanko"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/timosg/hanko/releases/download/v0.4.0/hanko-0.4.0-aarch64-apple-darwin.tar.gz"
-    sha256 "e3731f1d8cffc55b0f65aec5462572f78facd5535f9502b4f8172eefe11ecd0b"
+    url "https://github.com/timosg/hanko/releases/download/v0.5.0/hanko-0.5.0-aarch64-apple-darwin.tar.gz"
+    sha256 "31c23784aabd537f0ed6f72f81aa03a48957ef1127a3e305e8afebf9e55d160c"
   else
-    url "https://github.com/timosg/hanko/releases/download/v0.4.0/hanko-0.4.0-x86_64-apple-darwin.tar.gz"
-    sha256 "0f5f08f1d8400fb75185a258ebe6518c34062c2d00b4e1b73b7cbea3e919c4cd"
+    url "https://github.com/timosg/hanko/releases/download/v0.5.0/hanko-0.5.0-x86_64-apple-darwin.tar.gz"
+    sha256 "c3ffec8465cbda268ebaf9948e709f337da9aa6129ba8414c79ef10286f51f0c"
   end
 
   def install
@@ -25,9 +25,9 @@ class Hanko < Formula
 
   def caveats
     <<~EOS
-      Oberfläche öffnen:                hanko app
-      gh und glab pro Ordner:           hanko shell install
-      Vor dem Deinstallieren aufräumen: hanko uninstall
+      Open the app:              hanko app
+      gh and glab per folder:    hanko shell install
+      Clean up before removing:  hanko uninstall
     EOS
   end
 
